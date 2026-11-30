@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Dataset Studio
+GenericName=Image and Caption Editor
+Comment=Image and caption editor for AI datasets
+Exec=dataset-studio
+Icon=dataset-studio
+Terminal=false
+StartupNotify=true
+Categories=Graphics;Utility;
+Keywords=dataset;images;captions;AI;machine learning;training;
+DBusActivatable=false

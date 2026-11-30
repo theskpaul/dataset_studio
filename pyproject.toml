@@ -1,0 +1,25 @@
+[project]
+name = "dataset-studio"
+version = "2.17.2"
+description = "Image and caption editor for AI datasets"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6",
+    "shiboken6",
+    "Pillow",
+    "opencv-python-headless",
+    "numpy",
+    "onnxruntime",
+    "huggingface_hub",
+    "transformers",
+    "tokenizers",
+    "torch",
+]
+
+# Dataset Studio is run directly as `python main.py` (see package.nix's
+# launcher script), not pip-installed as a library or console-script entry
+# point, so this is a dependency-only uv project rather than a buildable
+# package - `package = false` tells uv not to attempt a wheel build.
+[tool.uv]
+package = false

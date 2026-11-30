@@ -1,0 +1,20 @@
+# Runtime dependencies for Dataset Studio.
+#
+# This is the non-NixOS installation path: `python -m pip install -r requirements.txt`.
+# The Nix package (package.nix / flake.nix) remains the native, reproducible
+# packaging path and is authoritative for the packaged version number.
+#
+# Kept in sync with package.nix's python3Packages.withPackages list and with
+# the actual third-party imports in app/*.py - update both together when a
+# dependency is added, removed, or replaced.
+
+PySide6
+shiboken6
+Pillow
+opencv-python-headless
+numpy
+onnxruntime
+huggingface_hub
+transformers
+tokenizers
+torch
